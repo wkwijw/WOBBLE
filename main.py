@@ -830,5 +830,6 @@ class WobbleGame(Widget):
             touching = (
                 self.player["x"] < cx + 13 and
                 self.player["x"] + PLAYER_W > cx - 13 and
-                self.player["y"] < cy + 13 and
+                self.player["y"] < cy + 13 
+)
              
